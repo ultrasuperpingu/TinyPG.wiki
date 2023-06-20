@@ -47,7 +47,8 @@ The TinyPG Directive allows to specify the following parameters:
 
 The Parser Directive allows to specify the following parameters:
  * Generate: Is the parser has to be generated. Default is true.
- The ParseTree Directive allows to specify the following parameters:
+
+The ParseTree Directive allows to specify the following parameters:
  * Generate: Is the parser tree file (which contains evaluation code or is the base class for it) has to be generated. Default is true.
  @ParseTree Generate="true"%>
 
