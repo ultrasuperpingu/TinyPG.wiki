@@ -44,13 +44,18 @@ The TinyPG Directive allows to specify the following parameters:
 			If a relative path is specified, it will be interpretted as relative to the grammar file
  * RegexCompiled: For .net languages, specify if the Regex are instanciated with the RegexOption.Compiled option. Default is true.
 
+
 The Parser Directive allows to specify the following parameters:
  * Generate: Is the parser has to be generated. Default is true.
  The ParseTree Directive allows to specify the following parameters:
  * Generate: Is the parser tree file (which contains evaluation code or is the base class for it) has to be generated. Default is true.
  @ParseTree Generate="true"%>
+
+
 The Scanner Directive allows to specify the following parameters:
  * Generate: Is the scanner file has to be generated. Default is true.
  * CustomCode: Custom code to be included in the body of the Scanner class. Default is "".
+
+
 The TextHighlighter Directive (not allowed in none .net languages for now) allows to specify the following parameters:
  * Generate: Is the text highlighter file has to be generated. Default is false.
