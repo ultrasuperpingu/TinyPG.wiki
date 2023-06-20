@@ -15,21 +15,21 @@ https://github.com/ultrasuperpingu/TinyPG/tree/main/VSCode/tinypg
 ### General structure
 A TinyPG grammar file contains:
  * Directives:
-  ** They start with "<%" and ends with "%>"
-  ** Their name is specified with @Name just after the opening "<%"
-  ** They contains a list of attributes with the form Name=Value
-  ** Their value can be specified with a regular or verbatim string, or a code block.
+  * They start with "<%" and ends with "%>"
+  * Their name is specified with @Name just after the opening "<%"
+  * They contains a list of attributes with the form Name=Value
+  * Their value can be specified with a regular or verbatim string, or a code block.
  * Rules:
-  ** They can be optionally tagged with an rule attribute with the following syntax: [AttributeName(parameters)] (braces and parameters are optional)
-  ** They start with the rule name followed by the rule specification
-  ** They can be terminal: the rule specification consists in a (verbatim)string containing a regex
-  ** Or non terminal: the rule specification can be:
-    *** A concat rule: a sequence a symbols expected (ex: Token1 Token2) (you can see that as a "And" rule)
-    *** A choice rule: a list of possible rules (ex: Token1 | Token2)  (you can see that as a "Or" rule)
-    *** An unary operator rule: each symbol can be followed by an unary operator:
-      **** "?": optional rule = match if the symbol is not present or is present once only
-      **** "+": once or more rule = match if the symbol is is present once or more
-      **** "*": any rule = match if the symbol is not present or is is present once or more
+  * They can be optionally tagged with an rule attribute with the following syntax: [AttributeName(parameters)] (braces and parameters are optional)
+  * They start with the rule name followed by the rule specification
+  * They can be terminal: the rule specification consists in a (verbatim)string containing a regex
+  * Or non terminal: the rule specification can be:
+    * A concat rule: a sequence a symbols expected (ex: Token1 Token2) (you can see that as a "And" rule)
+    * A choice rule: a list of possible rules (ex: Token1 | Token2)  (you can see that as a "Or" rule)
+    * An unary operator rule: each symbol can be followed by an unary operator:
+      * "?": optional rule = match if the symbol is not present or is present once only
+      * "+": once or more rule = match if the symbol is is present once or more
+      * "*": any rule = match if the symbol is not present or is is present once or more
 
 ### Directives
 The TinyPG Directive allows to specify the following parameters:
