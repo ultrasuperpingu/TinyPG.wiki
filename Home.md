@@ -14,12 +14,12 @@ https://github.com/ultrasuperpingu/TinyPG/tree/main/VSCode/tinypg
 ## Writing a Grammar
 ### General structure
 A TinyPG grammar file contains:
- * Directives:
+* Directives:
   * They start with "<%" and ends with "%>"
   * Their name is specified with @Name just after the opening "<%"
   * They contains a list of attributes with the form Name=Value
   * Their value can be specified with a regular or verbatim string, or a code block.
- * Rules:
+* Rules:
   * They can be optionally tagged with an rule attribute with the following syntax: [AttributeName(parameters)] (braces and parameters are optional)
   * They start with the rule name followed by the rule specification
   * They can be terminal: the rule specification consists in a (verbatim)string containing a regex
