@@ -1,0 +1,56 @@
+TinyPG Documentation
+
+TinyPG is a small LL(1) parser generator. It allow to write 
+
+## Installation
+Release of TinyPG consist of a zip file containing the IDE and the Command Line executables. Just unzip somewhere on your PC. You can add the TinyPGCL directory to the environment variable PATH.
+
+The TinyPGCL.exe file is a command line program allowing to generate source code
+The TinyPG.exe is an IDE featuring highlight syntax, code completion and some debugging features.
+
+### VSCode
+https://github.com/ultrasuperpingu/TinyPG/tree/main/VSCode/tinypg
+
+## Writing a Grammar
+### General structure
+A TinyPG grammar file contains:
+ * Directives:
+  - They start with "<%" and ends with "%>"
+  - Their name is specified with @Name just after the opening "<%"
+  - They contains a list of attributes with the form Name=Value
+  - Their value can be specified with a regular or verbatim string, or a code block.
+ * Rules:
+  - They can be optionally tagged with an rule attribute with the following syntax: [AttributeName(parameters)] (braces and parameters are optional)
+  - They start with the rule name followed by the rule specification
+  - They can be terminal: the rule specification consists in a (verbatim)string containing a regex
+  - Or non terminal: the rule specification can be:
+    * A concat rule: a sequence a symbols expected (ex: Token1 Token2) (you can see that as a "And" rule)
+    * A choice rule: a list of possible rules (ex: Token1 | Token2)  (you can see that as a "Or" rule)
+    * An unary operator rule: each symbol can be followed by an unary operator:
+      - "?": optional rule = match if the symbol is not present or is present once only
+      - "+": once or more rule = match if the symbol is is present once or more
+      - "*": any rule = match if the symbol is not present or is is present once or more
+
+### Directives
+The TinyPG Directive allows to specify the following parameters:
+ * Language: c#, cs, csharp, vb, vb.net, vbnet, visualbasic,
+ 		 java, cpp, c++ (case insensitive). Default is C#.
+ * Namespace: The namespace of the generated code. This can't be empty. Default is TinyPG.
+ * OutputPath: The directory where the generated files will be produced.
+			The default value is the current directory.
+			If a relative path is specified, it will be interpretted as relative to the grammar file
+ * TemplatePath: The directory where the template files used for generation will be found.
+			The default value is language dependant but will be in {ExeFileDir}\Template\{Language}
+			If a relative path is specified, it will be interpretted as relative to the grammar file
+ * RegexCompiled: For .net languages, specify if the Regex are instanciated with the RegexOption.Compiled option. Default is true.
+
+The Parser Directive allows to specify the following parameters:
+ * Generate: Is the parser has to be generated. Default is true.
+ The ParseTree Directive allows to specify the following parameters:
+ * Generate: Is the parser tree file (which contains evaluation code or is the base class for it) has to be generated. Default is true.
+ @ParseTree Generate="true"%>
+The Scanner Directive allows to specify the following parameters:
+ * Generate: Is the scanner file has to be generated. Default is true.
+ * CustomCode: Custom code to be included in the body of the Scanner class. Default is "".
+The TextHighlighter Directive (not allowed in none .net languages for now) allows to specify the following parameters:
+ * Generate: Is the text highlighter file has to be generated. Default is false.
