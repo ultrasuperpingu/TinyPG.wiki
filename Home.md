@@ -21,10 +21,10 @@ The syntax is:
 `TinyPGCL [options] [grammarFilesList]`
 
 Supported options are:
-  * --language
-  * --output-path
-  * --template-path path
-  * --namespace
+  * --language: Override the TinyPG's Language attribute
+  * --output-path: Override the TinyPG's OutputPath attribute
+  * --template-path path: Override the TinyPG's TemplatePath attribute
+  * --namespace: Override the TinyPG's Namespace attribute
 
 ### VSCode
 https://github.com/ultrasuperpingu/TinyPG/tree/main/VSCode/tinypg
