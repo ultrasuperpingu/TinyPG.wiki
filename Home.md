@@ -8,6 +8,7 @@ Release of TinyPG consist of a zip file containing the IDE and the Command Line 
 The TinyPGCL.exe file is a command line program allowing to generate source code
 The TinyPG.exe is an IDE featuring highlight syntax, code completion and some debugging features.
 
+## Provided Tools
 ### TinyPG IDE
 You can launch the IDE in command line. If you specifiy arguments, a file argument will open this file. If you add the -g (or --generate) argument, the code will be generated from the grammar and the executable will close without opening the IDE.
 
@@ -75,3 +76,12 @@ The Scanner Directive allows to specify the following parameters:
 
 The TextHighlighter Directive (not allowed in none .net languages for now) allows to specify the following parameters:
  * Generate: Is the text highlighter file has to be generated. Default is false.
+
+### Writing the rules
+#### Terminal Rules
+TODO
+#### Non-Terminal Rules
+TODO
+### Customizing Generated Code
+TODO: Specify the template files
+TODO: Replacement strings
