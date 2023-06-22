@@ -2,6 +2,8 @@ TinyPG is a small LL(1) parser generator.
 
 Its main purpose is to generate standalone files allowing the parse an input corresponding to a grammar without any dependancy and to be simple enough for people to modify it for their needs.
 
+It can produce parser code for the input grammar in C#, VB.Net, Java and C++.
+
 ## Installation
 Release of TinyPG consist of a zip file containing the IDE and the Command Line executables. Just unzip somewhere on your PC. You can add the TinyPGCL directory to the environment variable PATH.
 
