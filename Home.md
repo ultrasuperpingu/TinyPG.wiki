@@ -8,6 +8,21 @@ Release of TinyPG consist of a zip file containing the IDE and the Command Line 
 The TinyPGCL.exe file is a command line program allowing to generate source code
 The TinyPG.exe is an IDE featuring highlight syntax, code completion and some debugging features.
 
+### TinyPG IDE
+You can launch the IDE in command line. If you specifiy arguments, a file argument will open this file. If you add the -g (or --generate) argument, the code will be generated from the grammar and the executable will close without opening the IDE.
+
+### TinyPG Command line
+The command line executable allows to generate code from grammar on multiple files at once and overriding parameters that are specified in the grammar file.
+
+The syntax is:
+`TinyPGCL [options] [grammarFilesList]`
+
+Supported options are:
+  * --language
+  * --output-path
+  * --template-path path
+  * --namespace
+
 ### VSCode
 https://github.com/ultrasuperpingu/TinyPG/tree/main/VSCode/tinypg
 
