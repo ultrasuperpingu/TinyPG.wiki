@@ -1,6 +1,6 @@
 TinyPG Documentation
 
-TinyPG is a small LL(1) parser generator. It allow to write 
+TinyPG is a small LL(1) parser generator.
 
 ## Installation
 Release of TinyPG consist of a zip file containing the IDE and the Command Line executables. Just unzip somewhere on your PC. You can add the TinyPGCL directory to the environment variable PATH.
