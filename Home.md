@@ -1,5 +1,3 @@
-TinyPG Documentation
-
 TinyPG is a small LL(1) parser generator.
 
 ## Installation
