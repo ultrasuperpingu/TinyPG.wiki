@@ -50,7 +50,7 @@ A TinyPG grammar file contains:
       * "*": any rule = match if the symbol is not present or is is present once or more
 
 ### Directives
-[[Directives|More details]]
+[[wiki/Directives|More details]]
 
 The TinyPG Directive allows to specify the following parameters:
  * Language: c#, cs, csharp, vb, vb.net, vbnet, visualbasic,
