@@ -51,6 +51,7 @@ A TinyPG grammar file contains:
 
 ### Directives
 [[More details|Directives]]
+
 Directives allow to specify some parameters relative to the code generation process.
 
 The main directive is the TinyPG directive:
