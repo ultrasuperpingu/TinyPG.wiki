@@ -80,6 +80,7 @@ The TextHighlighter Directive (not allowed in none .net languages for now) allow
 
 ### Writing the rules
 #### Terminal Rules
+[[More details|Terminal Rules]]
 Terminal rules are defined with regular expressions. The syntax is:
 
 `TERMINAL_RULE_NAME -> "MyRegex";`
