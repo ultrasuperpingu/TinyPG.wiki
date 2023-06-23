@@ -32,7 +32,8 @@ The attributes parameters can be of type:
  - string literal (ex: "my string")
  - verbatim string literal (ex: @"""my string""")
  - integer (ex: 12)
- - hex integer(ex: 0x12)
+ - hex integer(ex: 0x1215AF (3 bytes))
+ - float (ex: 3.14)
 
 The available attributes are:
  - `[IgnoreCase]`: the regex will ignore the case
