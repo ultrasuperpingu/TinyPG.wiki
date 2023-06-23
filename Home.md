@@ -80,7 +80,14 @@ The TextHighlighter Directive (not allowed in none .net languages for now) allow
 
 ### Writing the rules
 #### Terminal Rules
-TODO
+Terminal rules are defined with regular expressions. The syntax is:
+
+`TERMINAL_RULE_NAME -> "MyRegex";`
+
+Here, the name of the terminal rule can be any identifier (that means, starting with a letter or a _ and followed by letters, _ or digits). The regex can be specified by a regular string or a [verbatim string](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/verbatim).
+
+TinyPG will add a regex anchor to match the beginning of the parsed content, so you should not add such anchors (like ^ or \A). If you do, (because Tiny parser will try to not add such an anchor if it is already there), you should know that the scanner use the [Regex.Match(string, int)](https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex.match?view=net-7.0#system-text-regularexpressions-regex-match(system-string-system-int32)) method. So a ^ or \A anchor will fail in C# and VB, but you can use \G as suggested in the documentation tips.
+
 #### Non-Terminal Rules
 TODO
 ### Customizing Generated Code
